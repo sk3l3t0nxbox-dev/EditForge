@@ -1,0 +1,25 @@
+{
+  "name": "Logo Glow",
+  "credit": "LOFIX18",
+  "about": "A glowing liquid TikTok logo morphs in and your name writes on beside it (2 s). Swap the logo image in the imported 'your logo' footage (Instagram/Star/Warrior PNGs are in the template folder).",
+  "mainComp": "Comp 1",
+  "textComp": "Animation Comp",
+  "tagLayers": [],
+  "userLayers": [
+    "LOFIX18"
+  ],
+  "userFormat": "{USER}",
+  "caps": true,
+  "font": "LucidaHandwriting-Italic",
+  "fallbackFont": "MeowScript-Regular",
+  "length": 2,
+  "size": [
+    1080,
+    1080
+  ],
+  "fill": 1,
+  "needs": [
+    "PEDG",
+    "S_DropShadow"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Copyright Outro",
+  "credit": "OMBRITH",
+  "about": "White flash into a glowing © YEAR YOURNAME COPYRIGHT RESERVED. line that fades out (1.3 s). Put it at the very end.",
+  "mainComp": "Comp 1",
+  "textComp": "Comp 1",
+  "tagLayers": [],
+  "userLayers": [
+    "© 2026 OMBRITH COPYRIGHT RESERVED."
+  ],
+  "userFormat": "© {YEAR} {USER} COPYRIGHT RESERVED.",
+  "caps": true,
+  "length": 1.3,
+  "size": [
+    1080,
+    1080
+  ],
+  "fill": 1,
+  "needs": [
+    "PEDG"
+  ],
+  "cover": true
+}

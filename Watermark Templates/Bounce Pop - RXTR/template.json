@@ -1,0 +1,27 @@
+{
+  "name": "Bounce Pop",
+  "credit": "RXTR (@rxtronyt)",
+  "about": "Your tag flies in letter by letter with motion blur, pops, then turns into EDITED BY @USERNAME and scales away. Purple-blue gradient + outline, bouncy text animators, S_Shake hit.",
+  "mainComp": "Comp 1",
+  "textComp": "Pre-comp 1",
+  "tagLayers": [
+    "RXTR 2"
+  ],
+  "userLayers": [
+    "@RXTRONYT"
+  ],
+  "caps": true,
+  "font": "Provicali",
+  "fallbackFont": "Poppins-Black",
+  "length": 2.85,
+  "size": [
+    1920,
+    1080
+  ],
+  "fill": 0.9,
+  "needs": [
+    "S_Shake"
+  ],
+  "fontUrl": "https://www.fontspace.com/provicali-font-f41949",
+  "fontLink": "Get the Provicali font (free).url"
+}

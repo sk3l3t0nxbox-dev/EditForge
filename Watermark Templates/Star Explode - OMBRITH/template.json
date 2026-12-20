@@ -1,0 +1,34 @@
+{
+  "name": "Star Explode",
+  "credit": "OMBRITH",
+  "about": "Letters assemble, colourful stars burst around YOUR NAME / edited by, then it shrinks away (2.7 s). Twitch + S_Shake + Deep Glow.",
+  "mainComp": "render here",
+  "textComp": "Change text here",
+  "tagLayers": [],
+  "userLayers": [
+    "OMBRITH"
+  ],
+  "userFormat": "{USER}",
+  "caps": true,
+  "font": "Punkboy2.0",
+  "fallbackFont": "Bangers-Regular",
+  "fontUrl": "https://www.1001fonts.com/punkboy-font.html",
+  "fontLink": "Get the Punkboy font (free).url",
+  "length": 2.7,
+  "size": [
+    2160,
+    2160
+  ],
+  "fill": 1,
+  "needs": [
+    "Videocopilot Twitch",
+    "S_Shake",
+    "PEDG"
+  ],
+  "disableEffects": [
+    "tc Shine"
+  ],
+  "fontAlts": [
+    "Punkboy"
+  ]
+}

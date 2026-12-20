@@ -1,0 +1,25 @@
+{
+  "name": "Saber Signature",
+  "credit": "jayd3nfx",
+  "about": "Your name in a handwritten script, traced on by a glowing blue Saber beam (3 s). Needs Video Copilot Saber (free).",
+  "mainComp": "Comp 1",
+  "textComp": "Comp 1",
+  "tagLayers": [],
+  "userLayers": [
+    "jayd3nfx"
+  ],
+  "userFormat": "{user}",
+  "caps": false,
+  "font": "SnellRoundhand",
+  "fallbackFont": "GreatVibes-Regular",
+  "length": 3,
+  "size": [
+    1080,
+    1080
+  ],
+  "fill": 1,
+  "needs": [
+    "VIDEOCOPILOT LightSaber"
+  ],
+  "placeBlend": "ADD"
+}
