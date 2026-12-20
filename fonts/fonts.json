@@ -1,0 +1,482 @@
+[
+ {
+  "cat": "Clean",
+  "family": "Inter",
+  "style": "Black",
+  "ps": "Inter-Black",
+  "file": "Clean/Inter[opsz,wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Clean",
+  "family": "Manrope",
+  "style": "ExtraBold",
+  "ps": "Manrope-ExtraBold",
+  "file": "Clean/Manrope[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Clean",
+  "family": "Montserrat",
+  "style": "Black",
+  "ps": "Montserrat-Black",
+  "file": "Clean/Montserrat[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Clean",
+  "family": "Poppins",
+  "style": "Black",
+  "ps": "Poppins-Black",
+  "file": "Clean/Poppins-Black.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Clean",
+  "family": "Poppins",
+  "style": "Bold",
+  "ps": "Poppins-Bold",
+  "file": "Clean/Poppins-Bold.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Gothic",
+  "family": "Grenze Gotisch",
+  "style": "Regular",
+  "ps": "GrenzeGotisch-Regular",
+  "file": "Gothic/GrenzeGotisch[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Gothic",
+  "family": "Jacquard 24",
+  "style": "Regular",
+  "ps": "Jacquard24-Regular",
+  "file": "Gothic/Jacquard24-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Gothic",
+  "family": "Metal Mania",
+  "style": "Regular",
+  "ps": "MetalMania-Regular",
+  "file": "Gothic/MetalMania-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Gothic",
+  "family": "New Rocker",
+  "style": "Regular",
+  "ps": "NewRocker-Regular",
+  "file": "Gothic/NewRocker-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Gothic",
+  "family": "Pirata One",
+  "style": "Regular",
+  "ps": "PirataOne-Regular",
+  "file": "Gothic/PirataOne-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Gothic",
+  "family": "UnifrakturCook",
+  "style": "Bold",
+  "ps": "UnifrakturCook-Bold",
+  "file": "Gothic/UnifrakturCook-Bold.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Gothic",
+  "family": "UnifrakturMaguntia",
+  "style": "Book",
+  "ps": "UnifrakturMaguntia",
+  "file": "Gothic/UnifrakturMaguntia-Book.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Creepster",
+  "style": "Regular",
+  "ps": "Creepster-Regular",
+  "file": "Grunge-FX/Creepster-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Nosifer",
+  "style": "Regular",
+  "ps": "Nosifer-Regular",
+  "file": "Grunge-FX/Nosifer-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Permanent Marker",
+  "style": "Regular",
+  "ps": "PermanentMarker-Regular",
+  "file": "Grunge-FX/PermanentMarker-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Press Start 2P",
+  "style": "Regular",
+  "ps": "PressStart2P-Regular",
+  "file": "Grunge-FX/PressStart2P-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Rock Salt",
+  "style": "Regular",
+  "ps": "RockSalt-Regular",
+  "file": "Grunge-FX/RockSalt-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Rubik Burned",
+  "style": "Regular",
+  "ps": "RubikBurned-Regular",
+  "file": "Grunge-FX/RubikBurned-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Rubik Distressed",
+  "style": "Regular",
+  "ps": "RubikDistressed-Regular",
+  "file": "Grunge-FX/RubikDistressed-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Rubik Glitch",
+  "style": "Regular",
+  "ps": "RubikGlitch-Regular",
+  "file": "Grunge-FX/RubikGlitch-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Rubik Microbe",
+  "style": "Regular",
+  "ps": "RubikMicrobe-Regular",
+  "file": "Grunge-FX/RubikMicrobe-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Rubik Vinyl",
+  "style": "Regular",
+  "ps": "RubikVinyl-Regular",
+  "file": "Grunge-FX/RubikVinyl-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Rubik Wet Paint",
+  "style": "Regular",
+  "ps": "RubikWetPaint-Regular",
+  "file": "Grunge-FX/RubikWetPaint-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Silkscreen",
+  "style": "Bold",
+  "ps": "Silkscreen-Bold",
+  "file": "Grunge-FX/Silkscreen-Bold.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Silkscreen",
+  "style": "Regular",
+  "ps": "Silkscreen-Regular",
+  "file": "Grunge-FX/Silkscreen-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "Special Elite",
+  "style": "Regular",
+  "ps": "SpecialElite-Regular",
+  "file": "Grunge-FX/SpecialElite-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Grunge-FX",
+  "family": "VT323",
+  "style": "Regular",
+  "ps": "VT323-Regular",
+  "file": "Grunge-FX/VT323-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Anton",
+  "style": "Regular",
+  "ps": "Anton-Regular",
+  "file": "Impact/Anton-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Antonio",
+  "style": "Bold",
+  "ps": "Antonio-Bold",
+  "file": "Impact/Antonio[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Impact",
+  "family": "Archivo Black",
+  "style": "Regular",
+  "ps": "ArchivoBlack-Regular",
+  "file": "Impact/ArchivoBlack-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Bangers",
+  "style": "Regular",
+  "ps": "Bangers-Regular",
+  "file": "Impact/Bangers-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Bebas Neue",
+  "style": "Regular",
+  "ps": "BebasNeue-Regular",
+  "file": "Impact/BebasNeue-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Big Shoulders Display",
+  "style": "Black",
+  "ps": "BigShouldersDisplay-Black",
+  "file": "Impact/BigShouldersDisplay[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Impact",
+  "family": "Black Ops One",
+  "style": "Regular",
+  "ps": "BlackOpsOne-Regular",
+  "file": "Impact/BlackOpsOne-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Bowlby One",
+  "style": "Regular",
+  "ps": "BowlbyOne-Regular",
+  "file": "Impact/BowlbyOne-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Bungee",
+  "style": "Regular",
+  "ps": "Bungee-Regular",
+  "file": "Impact/Bungee-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Dela Gothic One",
+  "style": "Regular",
+  "ps": "DelaGothicOne-Regular",
+  "file": "Impact/DelaGothicOne-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "League Gothic",
+  "style": "Regular",
+  "ps": "LeagueGothicRegular-Regular",
+  "file": "Impact/LeagueGothic[wdth].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Impact",
+  "family": "Oswald",
+  "style": "Bold",
+  "ps": "Oswald-Bold",
+  "file": "Impact/Oswald[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Impact",
+  "family": "Rubik Mono One",
+  "style": "Regular",
+  "ps": "RubikMonoOne-Regular",
+  "file": "Impact/RubikMonoOne-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Russo One",
+  "style": "Regular",
+  "ps": "RussoOne-Regular",
+  "file": "Impact/RussoOne-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Six Caps",
+  "style": "Regular",
+  "ps": "SixCaps",
+  "file": "Impact/SixCaps.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Impact",
+  "family": "Teko",
+  "style": "Bold",
+  "ps": "Teko-Bold",
+  "file": "Impact/Teko[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Signature",
+  "family": "Allura",
+  "style": "Regular",
+  "ps": "Allura-Regular",
+  "file": "Signature/Allura-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Signature",
+  "family": "Great Vibes",
+  "style": "Regular",
+  "ps": "GreatVibes-Regular",
+  "file": "Signature/GreatVibes-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Signature",
+  "family": "Herr Von Muellerhoff",
+  "style": "Regular",
+  "ps": "HerrVonMuellerhoff-Regular",
+  "file": "Signature/HerrVonMuellerhoff-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Signature",
+  "family": "Meow Script",
+  "style": "Regular",
+  "ps": "MeowScript-Regular",
+  "file": "Signature/MeowScript-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Signature",
+  "family": "Monsieur La Doulaise",
+  "style": "Regular",
+  "ps": "MonsieurLaDoulaise-Regular",
+  "file": "Signature/MonsieurLaDoulaise-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Signature",
+  "family": "Mrs Saint Delafield",
+  "style": "Regular",
+  "ps": "MrsSaintDelafield-Regular",
+  "file": "Signature/MrsSaintDelafield-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Signature",
+  "family": "Pinyon Script",
+  "style": "Regular",
+  "ps": "PinyonScript-Regular",
+  "file": "Signature/PinyonScript-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Signature",
+  "family": "Sacramento",
+  "style": "Regular",
+  "ps": "Sacramento-Regular",
+  "file": "Signature/Sacramento-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Wide-Tech",
+  "family": "Audiowide",
+  "style": "Regular",
+  "ps": "Audiowide-Regular",
+  "file": "Wide-Tech/Audiowide-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Wide-Tech",
+  "family": "Michroma",
+  "style": "Regular",
+  "ps": "Michroma-Regular",
+  "file": "Wide-Tech/Michroma-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Wide-Tech",
+  "family": "Monoton",
+  "style": "Regular",
+  "ps": "Monoton-Regular",
+  "file": "Wide-Tech/Monoton-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Wide-Tech",
+  "family": "Orbitron",
+  "style": "Bold",
+  "ps": "Orbitron-Bold",
+  "file": "Wide-Tech/Orbitron[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Wide-Tech",
+  "family": "Space Grotesk",
+  "style": "Bold",
+  "ps": "SpaceGrotesk-Bold",
+  "file": "Wide-Tech/SpaceGrotesk[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Wide-Tech",
+  "family": "Syncopate",
+  "style": "Bold",
+  "ps": "Syncopate-Bold",
+  "file": "Wide-Tech/Syncopate-Bold.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Wide-Tech",
+  "family": "Syncopate",
+  "style": "Regular",
+  "ps": "Syncopate-Regular",
+  "file": "Wide-Tech/Syncopate-Regular.ttf",
+  "variable": false
+ },
+ {
+  "cat": "Wide-Tech",
+  "family": "Syne",
+  "style": "Bold",
+  "ps": "Syne-Bold",
+  "file": "Wide-Tech/Syne[wght].ttf",
+  "variable": true
+ },
+ {
+  "cat": "Wide-Tech",
+  "family": "Unbounded",
+  "style": "Bold",
+  "ps": "Unbounded-Bold",
+  "file": "Wide-Tech/Unbounded[wght].ttf",
+  "variable": true
+ }
+]
